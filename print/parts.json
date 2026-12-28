@@ -1,0 +1,101 @@
+{
+ "frame": {
+  "count": 1,
+  "size_mm": [
+   148.6,
+   84.0,
+   41.5
+  ],
+  "solid_cm3": 70.2
+ },
+ "deck": {
+  "count": 1,
+  "size_mm": [
+   96.4,
+   68.4,
+   1.8
+  ],
+  "solid_cm3": 8.6
+ },
+ "cover": {
+  "count": 1,
+  "size_mm": [
+   104.0,
+   76.0,
+   43.8
+  ],
+  "solid_cm3": 24.1
+ },
+ "head": {
+  "count": 1,
+  "size_mm": [
+   49.0,
+   49.0,
+   27.8
+  ],
+  "solid_cm3": 9.4
+ },
+ "head_cap": {
+  "count": 1,
+  "size_mm": [
+   43.7,
+   43.7,
+   17.0
+  ],
+  "solid_cm3": 4.2
+ },
+ "tail": {
+  "count": 1,
+  "size_mm": [
+   32.9,
+   27.5,
+   9.5
+  ],
+  "solid_cm3": 1.9
+ },
+ "thigh": {
+  "count": 4,
+  "size_mm": [
+   24.0,
+   70.0,
+   7.4
+  ],
+  "solid_cm3": 10.0
+ },
+ "dot": {
+  "count": 8,
+  "size_mm": [
+   12.0,
+   12.0,
+   4.4
+  ],
+  "solid_cm3": 0.3
+ },
+ "shin": {
+  "count": 4,
+  "size_mm": [
+   18.8,
+   64.1,
+   11.5
+  ],
+  "solid_cm3": 6.5
+ },
+ "foot": {
+  "count": 4,
+  "size_mm": [
+   17.1,
+   15.7,
+   16.5
+  ],
+  "solid_cm3": 1.8
+ },
+ "fit_tester": {
+  "count": 1,
+  "size_mm": [
+   40.0,
+   36.0,
+   6.0
+  ],
+  "solid_cm3": 6.3
+ }
+}

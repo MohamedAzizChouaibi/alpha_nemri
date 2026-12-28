@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>alpha_nemri building guide</title>
+<style>
+@page{size:A4;margin:14mm}*{box-sizing:border-box}body{font:12.5pt/1.45 "DejaVu Sans",Ubuntu,sans-serif;color:#14283a;margin:0}
+section{break-after:page}section:last-child{break-after:auto}h1{font-size:34pt;color:#1b6fb3;margin:0}h2{font-size:20pt;color:#1b6fb3;margin:0 0 3mm}h3{font-size:14pt;margin:5mm 0 1mm}
+img{display:block;width:100%;border-radius:5mm;margin:3mm 0}img.s{width:78%;margin:3mm auto}ol,ul{margin:2mm 0;padding-left:7mm}li{margin:1.6mm 0}
+.n{display:inline-block;background:#e8661b;color:#fff;border-radius:50%;width:12mm;height:12mm;line-height:12mm;text-align:center;margin-right:3mm}
+.b{background:#eaf4fb;border-radius:4mm;padding:3mm 5mm;margin:4mm 0}.w{background:#fde9dc;border-radius:4mm;padding:3mm 5mm;margin:4mm 0}
+table{border-collapse:collapse;width:100%;margin:3mm 0}td,th{border-bottom:.3mm solid #b9d2e2;padding:1.6mm 2mm;text-align:left}.two{display:grid;grid-template-columns:1fr 62mm;gap:8mm}
+</style>
+<section><h1>alpha_nemri</h1><p style="font-size:16pt;margin:1mm 0">Build your own walking robot</p><img src="../pictures/hero.png" alt="The finished robot">
+<div class="b"><b>For age 10 and older, together with an adult.</b> You plug and screw. No soldering.</div>
+<div class="w"><b>Read this first, with an adult</b><ul><li>Steps marked <b>Adult</b> are for an adult: the battery and charging.</li><li>Small parts. Keep them away from children under 3.</li><li>Keep fingers and hair away from the legs when they move. They can pinch.</li><li>Never open the battery, never make it wet, never push anything into the robot.</li><li>Something hot, or a strange smell? Switch off and call an adult.</li></ul></div></section>
+
+<section><h2>What is in the box</h2><table><tr><th>Part</th><th>How many</th></tr>
+<tr><td>Blue body</td><td>1</td></tr><tr><td>White back</td><td>1</td></tr><tr><td>Blue head and its white cap</td><td>1 + 1</td></tr><tr><td>White upper legs, <b>all the same</b></td><td>4</td></tr><tr><td>Blue lower legs, <b>all the same</b></td><td>4</td></tr><tr><td>Orange feet, with a rubber strip</td><td>4</td></tr><tr><td>Orange dots</td><td>8</td></tr><tr><td>Orange tail</td><td>1</td></tr>
+<tr><td>Motors, with arms and small screws</td><td>9</td></tr><tr><td>Power set: battery, switch, charging plug and the electronic boards on a black plate, already joined</td><td>1</td></tr><tr><td>Balance sensor with a 4-pin cable</td><td>1</td></tr><tr><td>Two touch sensors on one 4-pin cable</td><td>1</td></tr><tr><td>Screws for the white back</td><td>4</td></tr><tr><td>Charger</td><td>1</td></tr></table>
+<p>You also need a small cross screwdriver.</p>
+<div class="b"><b>Words to know</b><br><b>Motor:</b> turns to an exact angle and holds it, like your elbow.<br><b>Hip motor:</b> moves the whole leg. <b>Knee motor:</b> moves the lower leg.<br><b>Sensor:</b> lets the robot feel something, like touch or tilt.</div></section>
+
+<section><h2><span class="n">1</span>Motors into the body</h2><img src="1_body.png" alt="Five motors go into the blue body">
+<ol><li>Push the cable of each motor through the opening first.</li><li>Put <b>four motors</b> into the sides. Their round shafts look <b>out</b>. The shafts are at the <b>front</b> end in front, and at the <b>back</b> end behind, like in the picture.</li><li>Put <b>one motor</b> into the neck from above. Its shaft is on the side of the back.</li><li>Fix every motor with 2 small screws. Stop when the screw is snug.</li></ol></section>
+
+<section><h2><span class="n">2</span>Four lower legs</h2><img src="2_lower_leg.png" class="s" alt="A motor and an orange foot go on a blue lower leg">
+<p>Do this 4 times. All four are the same.</p><ol><li>Put the motor into the blue lower leg. The shaft is at the <b>top</b>.</li><li>Fix it with 2 small screws.</li><li>Push the orange foot on. Fix it with 1 small screw from the inside.</li></ol></section>
+
+<section><h2><span class="n">3</span>Battery and boards <small>(Adult)</small></h2><img src="3_power.png" class="s" alt="The battery goes into the body, the black plate goes on top">
+<ol><li>The switch must be <b>off</b>.</li><li>Stick the balance sensor flat on the floor under the neck. Its arrow <b>X</b> points to the front.</li><li>Lay the battery in the body with foam tape under it. Bring the switch and the charging plug out through the two holes at the back.</li><li>Put foam tape on the battery and lay the black plate on top.</li></ol></section>
+
+<section><h2><span class="n">4</span>Plug everything in</h2><p>The board has numbers. Put each plug on its number. The <b>brown</b> wire goes to the side marked <b>-</b>.</p>
+<table><tr><th>Number</th><th>Motor</th><th>Number</th><th>Motor</th></tr><tr><td><b>1</b></td><td>Front left hip</td><td><b>5</b></td><td>Back left hip</td></tr><tr><td><b>2</b></td><td>Front left knee</td><td><b>6</b></td><td>Back left knee</td></tr><tr><td><b>3</b></td><td>Front right hip</td><td><b>7</b></td><td>Back right hip</td></tr><tr><td><b>4</b></td><td>Front right knee</td><td><b>8</b></td><td>Back right knee</td></tr><tr><td></td><td></td><td><b>9</b></td><td>Neck</td></tr></table>
+<p>Left and right are the robot's own left and right.</p><p>The two white plugs: <b>B</b> is the balance sensor, <b>T</b> is touch. They fit only one way round.</p>
+<div class="w"><b>Check twice, then switch on.</b> An adult looks at all plugs first.</div>
+</section>
+
+<section><h2><span class="n">5</span>Say hello with the phone</h2><div class="two"><div><ol><li>Switch the robot on. It stays still.</li><li>On the phone, choose the Wi-Fi name on the robot's label. Type the password on the label.</li><li>Open <b>http://192.168.4.1</b></li><li>Scroll down, open <b>Set up the legs</b> and press <b>Middle</b>. All motors turn to their middle and hold it.</li></ol><div class="b">Leave it like this for step 6. The motors must stay in the middle while you put the legs on.</div></div><img src="phone.png" alt="The phone page" style="border:.4mm solid #b9d2e2"></div></section>
+
+<section><h2><span class="n">6</span>Put the legs on</h2><img src="4_legs.png" class="s" alt="The legs go on the motors"><ol>
+<li>Put a motor arm into each of the two hollows of a white upper leg. Fix each arm with 2 very small screws.</li><li>Push the upper leg on the <b>hip motor</b>. The lower end points down and a little <b>back</b>, like in the picture.</li><li>Push the lower leg into the other end. Upper and lower leg make a corner like the letter <b>L</b>, and the foot points to the <b>front</b>.</li><li>Fix both with the screw in the middle of the arm.</li><li>Do all four legs. They must all look the same.</li><li>One leg a little wrong? Correct it on the phone with <b>-</b> and <b>+</b>.</li></ol></section>
+
+<section><h2><span class="n">7</span>Head, back and tail</h2><img src="5_close.png" class="s" alt="Head, white back, tail and dots"><ol>
+<li>Fix the last motor arm under the head. Push the head on the neck, looking straight. Screw it from above, then click the white cap on.</li><li>Stick the two touch sensors under the two rings of the white back. The plug <b>T</b> stays in the board.</li><li>Put the back on and fix it with 4 screws.</li><li>Push in the tail and the 8 orange dots.</li></ol>
+<h2 style="margin-top:7mm"><span class="n">8</span>First steps</h2><ol><li>Put the robot on the floor, not on a table.</li><li>Press <b>Wake</b>, then <b>Stand</b>.</li><li>When it stands on a flat floor, press <b>Flat table</b> once. Now it knows what level is.</li><li>Hold <b>Forward</b>. It walks slowly, one foot at a time.</li></ol></section>
+
+<section><h2>Learn with your robot</h2>
+<h3>1. My first program</h3><p>Find <b>My program</b> on the phone page. Add: <i>Stand, Say hi, Forward, Sit</i>. Press <b>Run</b>. What happens when you change the order?</p>
+<h3>2. How fast is it?</h3><p>Make a program with one step: <i>Forward 20 s</i>. Measure how far it walks. Divide by 20. Now move the <b>Speed</b> slider and try again.</p>
+<h3>3. Walk a square</h3><p>Find out how many seconds a quarter turn takes. Then use <b>Repeat 4 times</b>: <i>Forward, Turn right</i>. A long turn can be two steps. Does it come back to the start? Why not exactly?</p>
+<h3>4. Slow or fast?</h3><p>The page shows <b>shaking</b>. Write the number down for <b>Slow walk</b> and for <b>Trot</b>. Count the feet in the air each time. Which walk is safer? Which is faster?</p>
+<h3>5. The feeling of balance</h3><p>Let it stand on a book. Lift one side slowly. What do the legs do? Switch off <b>Keep level</b> and try again.</p>
+<h3>6. Invent a dance</h3><p>Use at least 6 steps and a repeat. Show it to your family.</p>
+<div class="b"><b>Think about it:</b> the robot does exactly what your program says, also when the program is wrong. Finding the mistake is part of the work.</div></section>
+
+<section><h2>Charging <small>(Adult)</small></h2><ol><li>Switch the robot off.</li><li>Put the 3-pin plug from the back of the robot into the <b>2S</b> side of the charger.</li><li>Stay in the room while it charges. Use a table that cannot burn.</li><li>Unplug it when the charger shows that it is full.</li></ol><div class="w">Use only the charger from this box. Stop using the robot if the battery gets hot, smells or swells.</div>
+<h2 style="margin-top:8mm">Something is wrong?</h2><table><tr><th>What you see</th><th>What to do</th></tr>
+<tr><td>Nothing happens</td><td>Is it switched on? Charge the battery.</td></tr><tr><td>One leg does not move</td><td>Check the number and the direction of its plug.</td></tr><tr><td>One leg looks crooked</td><td>"Set up the legs": correct it with - and +.</td></tr><tr><td>It lies down by itself</td><td>The battery is empty. Charge it.</td></tr><tr><td>It leans when it stands</td><td>Press "Flat table" on a flat floor.</td></tr><tr><td>"Balance sensor not found"</td><td>Check plug B.</td></tr><tr><td>It slips</td><td>Clean the rubber on the feet.</td></tr><tr><td>It fell over</td><td>The motors switch off. Put it on its feet and press Wake.</td></tr></table></section></html>
